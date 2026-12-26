@@ -7,7 +7,7 @@ to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 import os
 
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-ENTRY = "I died at 13 percent. Everything after that is just my ghost finishing this text."
+ENTRY = "I died at 13 percent. My ghost is just finishing this text."
 
 
 def main() -> None:
